@@ -1,0 +1,9 @@
+{
+  "tag_name": "v1.2.0",
+  "body": "Fix login issue",
+  "assets": [
+    {
+      "browser_download_url": "..."
+    }
+  ]
+}
